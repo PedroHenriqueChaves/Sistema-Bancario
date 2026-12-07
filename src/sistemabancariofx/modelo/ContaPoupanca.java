@@ -31,7 +31,7 @@ public class ContaPoupanca extends Conta {
     public BigDecimal renderJuros() {
         BigDecimal juros = getSaldo().multiply(taxaRendimento).setScale(2, RoundingMode.HALF_UP);
         if (juros.compareTo(BigDecimal.ZERO) > 0) {
-            depositar(juros);
+            creditarInterno(juros, TipoMovimentacao.RENDIMENTO, "Rendimento mensal aplicado");
         }
         return juros;
     }
