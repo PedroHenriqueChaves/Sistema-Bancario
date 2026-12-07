@@ -1,6 +1,6 @@
 # Diferenças entre Java e PHP
 
-A versão Java original permanece intacta em [`legacy-java/`](../legacy-java/) e continua sendo a referência das regras de negócio. As regras detalhadas e suas fontes estão em [`REGRAS.md`](REGRAS.md).
+A implementação Java foi removida da branch principal para manter o repositório focado na versão PHP. As regras de negócio e as diferenças documentadas abaixo foram levantadas antes da remoção; os caminhos citados em [`REGRAS.md`](REGRAS.md) são os da estrutura Java original.
 
 ## Regras preservadas
 

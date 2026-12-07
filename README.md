@@ -17,7 +17,7 @@ O painel reúne saldos, contas e movimentações recentes. O sistema permite cad
 - PHP 8.3 ou superior, com `mbstring`, `pdo_sqlite` e `sqlite3`.
 - Composer 2.
 
-Não é necessário instalar ou configurar um servidor de banco de dados, Node.js ou Java para executar a versão PHP. O projeto Java permanece disponível em [`legacy-java/`](legacy-java/).
+Não é necessário instalar ou configurar um servidor de banco de dados, Node.js ou Java para executar a aplicação.
 
 ## Executar localmente
 
@@ -47,8 +47,6 @@ composer lint
 ```
 
 Os testes incluem os 17 casos de domínio portados da suíte JUnit, casos adicionais de arredondamento e transferência, serviços de aplicação e fluxos HTTP integrados ao SQLite. A análise estática usa Larastan/PHPStan no nível 8; o estilo é verificado pelo Pint. O GitHub Actions executa os três comandos em PHP 8.3 a cada push e pull request.
-
-Para conferir a implementação Java original, execute os testes Ant/JUnit a partir de `legacy-java/`, usando a configuração de bibliotecas do projeto NetBeans.
 
 ## Regras de negócio
 
