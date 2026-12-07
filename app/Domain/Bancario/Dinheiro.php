@@ -11,9 +11,7 @@ use Brick\Math\RoundingMode;
 
 final readonly class Dinheiro
 {
-    private function __construct(private int $centavos)
-    {
-    }
+    private function __construct(private int $centavos) {}
 
     public static function zero(): self
     {

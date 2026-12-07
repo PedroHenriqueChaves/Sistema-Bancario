@@ -14,8 +14,7 @@ final readonly class Movimentacao
         private Dinheiro $valor,
         private Dinheiro $saldoApos,
         private string $descricao,
-    ) {
-    }
+    ) {}
 
     public function dataHora(): DateTimeImmutable
     {

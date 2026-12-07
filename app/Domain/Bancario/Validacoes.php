@@ -6,9 +6,7 @@ namespace App\Domain\Bancario;
 
 final class Validacoes
 {
-    private function __construct()
-    {
-    }
+    private function __construct() {}
 
     public static function exigirTextoObrigatorio(?string $valor, string $nomeCampo): string
     {

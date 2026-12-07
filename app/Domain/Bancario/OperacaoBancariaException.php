@@ -6,6 +6,4 @@ namespace App\Domain\Bancario;
 
 use DomainException;
 
-final class OperacaoBancariaException extends DomainException
-{
-}
+final class OperacaoBancariaException extends DomainException {}

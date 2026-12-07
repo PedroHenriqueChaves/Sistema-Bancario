@@ -9,9 +9,7 @@ use Brick\Math\Exception\NumberFormatException;
 
 final class NumeroDecimal
 {
-    private function __construct()
-    {
-    }
+    private function __construct() {}
 
     public static function parse(string $texto, string $nomeCampo): BigDecimal
     {

@@ -8,9 +8,7 @@ use Brick\Math\BigDecimal;
 
 final readonly class Taxa
 {
-    private function __construct(private BigDecimal $valor)
-    {
-    }
+    private function __construct(private BigDecimal $valor) {}
 
     public static function deDecimal(string $valor, string $nomeCampo = 'Taxa'): self
     {

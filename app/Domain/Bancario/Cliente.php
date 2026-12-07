@@ -26,7 +26,7 @@ final class Cliente
         $normalizado = Validacoes::exigirTextoObrigatorio($cpf, 'CPF');
         $digitos = preg_replace('/\D/', '', $normalizado);
 
-        if (strlen($digitos) !== 11) {
+        if ($digitos === null || strlen($digitos) !== 11) {
             throw new OperacaoBancariaException('CPF deve conter 11 dígitos.');
         }
 

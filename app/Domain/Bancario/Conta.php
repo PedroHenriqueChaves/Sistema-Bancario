@@ -131,7 +131,7 @@ abstract class Conta implements Tributavel
         string $descricao,
     ): void {
         $this->movimentacoes[] = new Movimentacao(
-            new DateTimeImmutable(),
+            new DateTimeImmutable,
             $tipo,
             $valor,
             $this->saldo,
